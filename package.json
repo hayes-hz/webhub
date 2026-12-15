@@ -16,7 +16,7 @@
     "cors": "^2.8.5",
     "express": "^4.21.2",
     "mammoth": "^1.12.3",
-    "multer": "^2.0.2",
+    "multer": "^2.5.0",
     "pdf-parse": "^2.4.5"
   },
   "devDependencies": {
