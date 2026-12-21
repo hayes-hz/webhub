@@ -1,5 +1,7 @@
 # Webhub — Web项目管理-webhub
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 **简介**：自研 Web 项目集中管理平台。上传 HTML 后系统自动落盘发布并生成可访问网址，支持后续更新与维护；
 提供项目状态巡检、部署留痕、用户权限三项管理能力，并内置 AI 助手以 RAG 方式讲解平台规则条例。
 
